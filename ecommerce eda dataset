@@ -1,0 +1,151 @@
+order_id,customer_id,gender,age,region,city,category,sub_category,product_name,base_price,discount_pct,discount_amount,final_price,quantity,total_amount,order_date,delivery_date,delivery_days,payment_method,order_status,rating,review_count
+ORD-10001,CUST-1865,Male,34,South,Hyderabad,Electronics,Mobile,Mobile Product 12,2350.50,10,235.05,2115.45,2,4230.90,2023-01-03,2023-01-10,7,UPI,Delivered,4.2,312
+ORD-10002,CUST-1204,Female,27,West,Mumbai,Clothing,Women Wear,Women Wear Product 7,899.00,20,179.80,719.20,1,719.20,2023-01-05,2023-01-12,7,Credit Card,Delivered,3.8,87
+ORD-10003,CUST-2341,Male,45,North,Delhi,Books,Fiction,Fiction Product 23,350.00,0,0.00,350.00,3,1050.00,2023-01-07,2023-01-14,7,Debit Card,Delivered,4.5,204
+ORD-10004,CUST-1567,Female,31,,Chennai,Beauty,Skincare,Skincare Product 8,1200.75,15,180.11,1020.64,2,2041.28,2023-01-09,2023-01-18,9,UPI,Delivered,4.0,156
+ORD-10005,CUST-1023,Male,52,East,Kolkata,Home & Kitchen,Furniture,Furniture Product 31,4500.00,25,1125.00,3375.00,1,3375.00,2023-01-11,2023-01-23,12,Net Banking,Delivered,3.5,43
+ORD-10006,CUST-2187,Female,,West,Pune,Sports,Fitness,Fitness Product 5,750.00,10,75.00,675.00,2,1350.00,2023-01-13,2023-01-20,7,Cash on Delivery,Delivered,4.7,289
+ORD-10007,CUST-1432,Male,29,Central,Bhopal,Toys,Board Games,Board Games Product 18,450.00,0,0.00,450.00,1,450.00,2023-01-15,2023-01-19,4,Wallet,Delivered,4.1,67
+ORD-10008,CUST-2056,Female,38,South,Bangalore,Electronics,Laptop,Laptop Product 3,65000.00,5,3250.00,61750.00,1,61750.00,2023-01-17,2023-01-24,7,Credit Card,Delivered,4.8,521
+ORD-10009,CUST-1789,Male,23,North,Jaipur,Food,Snacks,Snacks Product 42,199.00,0,0.00,199.00,4,796.00,2023-01-19,2023-01-24,5,UPI,Delivered,3.9,178
+ORD-10010,CUST-1345,Female,41,West,Ahmedabad,Clothing,Footwear,Footwear Product 15,1850.00,30,555.00,1295.00,1,1295.00,2023-01-21,2023-01-30,9,Debit Card,Shipped,,0
+ORD-10011,CUST-2234,Male,33,East,Bhubaneswar,Books,Academic,Academic Product 9,780.00,10,78.00,702.00,2,1404.00,2023-01-23,2023-02-02,10,Net Banking,Delivered,4.3,93
+ORD-10012,CUST-1678,Female,26,South,Chennai,Beauty,Makeup,Makeup Product 27,650.50,20,130.10,520.40,3,1561.20,2023-01-25,2023-02-01,7,UPI,Delivered,3.7,214
+ORD-10013,CUST-1901,Male,48,Central,Indore,Electronics,Headphones,Headphones Product 6,3200.00,15,480.00,2720.00,1,2720.00,2023-01-27,2023-02-03,7,Credit Card,Delivered,4.6,387
+ORD-10014,CUST-1234,Female,35,North,Delhi,Home & Kitchen,Cookware,Cookware Product 22,2100.00,0,0.00,2100.00,2,4200.00,2023-01-29,2023-02-08,10,Debit Card,Delivered,4.4,132
+ORD-10015,CUST-2456,Male,19,West,Mumbai,Sports,Outdoor,Outdoor Product 11,550.00,5,27.50,522.50,2,1045.00,2023-01-31,2023-02-07,7,Wallet,Cancelled,,0
+ORD-10016,CUST-1567,Female,44,South,Kochi,Toys,Educational,Educational Product 33,380.00,0,0.00,380.00,2,760.00,2023-02-02,2023-02-09,7,Cash on Delivery,Delivered,4.2,56
+ORD-10017,CUST-2109,Male,37,East,Kolkata,Food,Beverages,Beverages Product 7,299.00,10,29.90,269.10,3,807.30,2023-02-04,2023-02-09,5,UPI,Delivered,3.6,189
+ORD-10018,CUST-1823,Female,28,North,Chandigarh,Clothing,Men Wear,Men Wear Product 19,1100.00,20,220.00,880.00,2,1760.00,2023-02-06,2023-02-13,7,Credit Card,Delivered,4.0,243
+ORD-10019,CUST-1456,Male,56,West,Surat,Electronics,Camera,Camera Product 44,18500.00,10,1850.00,16650.00,1,16650.00,2023-02-08,2023-02-17,9,Net Banking,Delivered,4.9,672
+ORD-10020,CUST-2287,Female,32,Central,Nagpur,Beauty,Haircare,Haircare Product 16,450.00,15,67.50,382.50,2,765.00,2023-02-10,2023-02-17,7,Debit Card,Delivered,3.8,98
+ORD-10021,CUST-1112,Male,24,South,Hyderabad,Books,Non-Fiction,Non-Fiction Product 5,520.00,0,0.00,520.00,1,520.00,2023-02-12,2023-02-19,7,UPI,Delivered,4.1,147
+ORD-10022,CUST-2378,Female,39,East,Patna,Home & Kitchen,Appliances,Appliances Product 28,8900.00,20,1780.00,7120.00,1,7120.00,2023-02-14,2023-02-26,12,Credit Card,Delivered,4.5,231
+ORD-10023,CUST-1634,Male,43,West,Pune,Sports,Yoga,Yoga Product 3,850.00,5,42.50,807.50,3,2422.50,2023-02-16,2023-02-23,7,Cash on Delivery,Delivered,4.3,167
+ORD-10024,CUST-2012,Female,30,North,Amritsar,Clothing,Kids Wear,Kids Wear Product 41,650.00,10,65.00,585.00,2,1170.00,2023-02-18,2023-02-25,7,Wallet,Delivered,3.9,72
+ORD-10025,CUST-1789,Male,47,Central,Raipur,Electronics,Tablet,Tablet Product 17,25000.00,15,3750.00,21250.00,1,21250.00,2023-02-20,2023-02-28,8,Net Banking,Processing,,0
+ORD-10026,CUST-1345,Female,22,South,Chennai,Food,Organic,Organic Product 9,380.00,0,0.00,380.00,4,1520.00,2023-02-22,2023-02-28,6,UPI,Delivered,4.0,89
+ORD-10027,CUST-2123,Male,51,West,Mumbai,Toys,Action Figures,Action Figures Product 26,720.00,20,144.00,576.00,1,576.00,2023-02-24,2023-03-04,8,Debit Card,Delivered,3.5,34
+ORD-10028,CUST-1901,Female,36,East,Guwahati,Beauty,Fragrance,Fragrance Product 38,2200.00,25,550.00,1650.00,1,1650.00,2023-02-26,2023-03-08,10,Credit Card,Returned,,0
+ORD-10029,CUST-1234,Male,28,North,Delhi,Books,Comics,Comics Product 14,280.00,0,0.00,280.00,3,840.00,2023-02-28,2023-03-07,7,UPI,Delivered,4.4,201
+ORD-10030,CUST-2456,Female,42,West,Ahmedabad,Home & Kitchen,Bedding,Bedding Product 7,3500.00,10,350.00,3150.00,2,6300.00,2023-03-02,2023-03-11,9,Net Banking,Delivered,4.2,118
+ORD-10031,CUST-1567,Male,25,South,Bangalore,Sports,Team Sports,Team Sports Product 21,920.00,0,0.00,920.00,2,1840.00,2023-03-04,2023-03-11,7,Wallet,Delivered,4.6,256
+ORD-10032,CUST-2234,Female,33,Central,Bhopal,Electronics,Mobile,Mobile Product 38,3800.00,20,760.00,3040.00,1,3040.00,2023-03-06,2023-03-13,7,Credit Card,Delivered,4.1,439
+ORD-10033,CUST-1678,Male,58,East,Kolkata,Clothing,Accessories,Accessories Product 12,450.00,15,67.50,382.50,3,1147.50,2023-03-08,2023-03-17,9,Debit Card,Delivered,3.7,64
+ORD-10034,CUST-2109,Female,27,West,Pune,Food,Bakery,Bakery Product 31,250.00,0,0.00,250.00,5,1250.00,2023-03-10,2023-03-15,5,UPI,Delivered,4.3,112
+ORD-10035,CUST-1456,Male,35,North,Jaipur,Beauty,Personal Care,Personal Care Product 18,890.00,10,89.00,801.00,2,1602.00,2023-03-12,2023-03-19,7,Cash on Delivery,Delivered,3.9,78
+ORD-10036,CUST-2287,Female,48,South,Hyderabad,Toys,Remote Control,Remote Control Product 5,1450.00,20,290.00,1160.00,1,1160.00,2023-03-14,2023-03-21,7,Credit Card,Delivered,4.5,187
+ORD-10037,CUST-1112,Male,21,West,Mumbai,Books,Biography,Biography Product 27,420.00,5,21.00,399.00,2,798.00,2023-03-16,2023-03-23,7,Wallet,Delivered,4.0,93
+ORD-10038,CUST-2378,Female,37,East,Bhubaneswar,Home & Kitchen,Decor,Decor Product 43,1800.00,25,450.00,1350.00,1,1350.00,2023-03-18,2023-03-29,11,Net Banking,Delivered,4.2,67
+ORD-10039,CUST-1634,Male,44,Central,Indore,Electronics,Headphones,Headphones Product 29,5500.00,0,0.00,5500.00,1,5500.00,2023-03-20,2023-03-27,7,Debit Card,Shipped,,0
+ORD-10040,CUST-2012,Female,29,North,Delhi,Sports,Water Sports,Water Sports Product 8,1200.00,15,180.00,1020.00,2,2040.00,2023-03-22,2023-03-29,7,UPI,Delivered,4.4,143
+ORD-10041,CUST-1789,Male,53,West,Surat,Clothing,Women Wear,Women Wear Product 33,1650.00,30,495.00,1155.00,1,1155.00,2023-03-24,2023-04-02,9,Credit Card,Delivered,3.6,58
+ORD-10042,CUST-1345,Female,26,South,Chennai,Food,Dairy,Dairy Product 16,180.00,0,0.00,180.00,4,720.00,2023-03-26,2023-03-31,5,UPI,Delivered,4.1,234
+ORD-10043,CUST-2123,Male,40,East,Kolkata,Beauty,Skincare,Skincare Product 41,950.00,20,190.00,760.00,2,1520.00,2023-03-28,2023-04-06,9,Debit Card,Delivered,4.7,312
+ORD-10044,CUST-1901,Female,31,North,Chandigarh,Toys,Dolls,Dolls Product 9,380.00,10,38.00,342.00,3,1026.00,2023-03-30,2023-04-06,7,Cash on Delivery,Delivered,3.8,45
+ORD-10045,CUST-1234,Male,57,West,Ahmedabad,Electronics,Laptop,Laptop Product 17,72000.00,10,7200.00,64800.00,1,64800.00,2023-04-01,2023-04-09,8,Net Banking,Delivered,4.9,834
+ORD-10046,CUST-2456,Female,24,Central,Nagpur,Books,Fiction,Fiction Product 7,390.00,0,0.00,390.00,2,780.00,2023-04-03,2023-04-10,7,Wallet,Delivered,4.2,176
+ORD-10047,CUST-1567,Male,38,South,Bangalore,Home & Kitchen,Cookware,Cookware Product 36,3200.00,15,480.00,2720.00,1,2720.00,2023-04-05,2023-04-15,10,UPI,Delivered,4.0,89
+ORD-10048,CUST-2234,Female,45,East,Patna,Sports,Fitness,Fitness Product 22,680.00,5,34.00,646.00,3,1938.00,2023-04-07,2023-04-14,7,Credit Card,Cancelled,,0
+ORD-10049,CUST-1678,Male,32,West,Mumbai,Clothing,Men Wear,Men Wear Product 44,950.00,20,190.00,760.00,2,1520.00,2023-04-09,2023-04-16,7,Debit Card,Delivered,3.9,127
+ORD-10050,CUST-2109,Female,19,North,Delhi,Beauty,Makeup,Makeup Product 5,550.00,0,0.00,550.00,1,550.00,2023-04-11,2023-04-18,7,UPI,Delivered,4.3,278
+ORD-10051,CUST-1456,Male,46,South,Hyderabad,Food,Snacks,Snacks Product 28,220.00,0,0.00,220.00,5,1100.00,2023-04-13,2023-04-18,5,Cash on Delivery,Delivered,3.7,156
+ORD-10052,CUST-2287,Female,36,West,Pune,Toys,Board Games,Board Games Product 31,520.00,10,52.00,468.00,2,936.00,2023-04-15,2023-04-22,7,Wallet,Delivered,4.5,92
+ORD-10053,CUST-1112,Male,28,East,Guwahati,Electronics,Camera,Camera Product 19,22000.00,15,3300.00,18700.00,1,18700.00,2023-04-17,2023-04-26,9,Net Banking,Delivered,4.8,567
+ORD-10054,CUST-2378,Female,41,Central,Bhopal,Books,Academic,Academic Product 36,680.00,5,34.00,646.00,3,1938.00,2023-04-19,2023-04-26,7,Credit Card,Delivered,4.1,134
+ORD-10055,CUST-1634,Male,55,North,Amritsar,Home & Kitchen,Furniture,Furniture Product 8,12000.00,20,2400.00,9600.00,1,9600.00,2023-04-21,2023-05-02,11,Debit Card,Delivered,4.4,78
+ORD-10056,CUST-2012,Female,23,South,Kochi,Clothing,Footwear,Footwear Product 28,2200.00,25,550.00,1650.00,1,1650.00,2023-04-23,2023-05-01,8,UPI,Delivered,3.6,43
+ORD-10057,CUST-1789,Male,39,West,Mumbai,Sports,Outdoor,Outdoor Product 36,780.00,10,78.00,702.00,2,1404.00,2023-04-25,2023-05-02,7,Wallet,Processing,,0
+ORD-10058,CUST-1345,Female,34,East,Kolkata,Beauty,Haircare,Haircare Product 23,520.00,15,78.00,442.00,3,1326.00,2023-04-27,2023-05-06,9,Cash on Delivery,Delivered,4.2,189
+ORD-10059,CUST-2123,Male,27,Central,Indore,Food,Beverages,Beverages Product 41,320.00,0,0.00,320.00,4,1280.00,2023-04-29,2023-05-04,5,UPI,Delivered,4.0,267
+ORD-10060,CUST-1901,Female,43,North,Delhi,Electronics,Mobile,Mobile Product 7,4500.00,20,900.00,3600.00,1,3600.00,2023-05-01,2023-05-08,7,Credit Card,Delivered,4.6,723
+ORD-10061,CUST-1234,Male,30,West,Surat,Toys,Educational,Educational Product 17,420.00,0,0.00,420.00,2,840.00,2023-05-03,2023-05-10,7,Debit Card,Delivered,4.3,61
+ORD-10062,CUST-2456,Female,50,South,Chennai,Books,Non-Fiction,Non-Fiction Product 32,580.00,10,58.00,522.00,1,522.00,2023-05-05,2023-05-12,7,Net Banking,Delivered,4.1,98
+ORD-10063,CUST-1567,Male,22,East,Bhubaneswar,Home & Kitchen,Appliances,Appliances Product 14,6500.00,15,975.00,5525.00,1,5525.00,2023-05-07,2023-05-18,11,UPI,Delivered,3.8,45
+ORD-10064,CUST-2234,Female,37,West,Pune,Clothing,Accessories,Accessories Product 38,680.00,20,136.00,544.00,3,1632.00,2023-05-09,2023-05-16,7,Credit Card,Cancelled,,0
+ORD-10065,CUST-1678,Male,48,North,Chandigarh,Sports,Yoga,Yoga Product 26,950.00,5,47.50,902.50,2,1805.00,2023-05-11,2023-05-18,7,Wallet,Delivered,4.5,213
+ORD-10066,CUST-2109,Female,25,South,Hyderabad,Beauty,Fragrance,Fragrance Product 12,1800.00,25,450.00,1350.00,1,1350.00,2023-05-13,2023-05-22,9,Debit Card,Delivered,4.7,345
+ORD-10067,CUST-1456,Male,42,Central,Nagpur,Food,Organic,Organic Product 27,420.00,0,0.00,420.00,3,1260.00,2023-05-15,2023-05-20,5,Cash on Delivery,Delivered,3.9,134
+ORD-10068,CUST-2287,Female,29,East,Kolkata,Toys,Action Figures,Action Figures Product 43,850.00,10,85.00,765.00,1,765.00,2023-05-17,2023-05-24,7,UPI,Delivered,4.2,76
+ORD-10069,CUST-1112,Male,54,West,Mumbai,Electronics,Tablet,Tablet Product 32,32000.00,15,4800.00,27200.00,1,27200.00,2023-05-19,2023-05-27,8,Net Banking,Delivered,4.8,892
+ORD-10070,CUST-2378,Female,33,North,Jaipur,Books,Comics,Comics Product 29,300.00,0,0.00,300.00,4,1200.00,2023-05-21,2023-05-28,7,Credit Card,Delivered,4.0,167
+ORD-10071,CUST-1634,Male,26,South,Bangalore,Clothing,Women Wear,Women Wear Product 16,1350.00,20,270.00,1080.00,2,2160.00,2023-05-23,2023-05-30,7,Debit Card,Returned,,0
+ORD-10072,CUST-2012,Female,46,East,Patna,Home & Kitchen,Decor,Decor Product 21,2200.00,10,220.00,1980.00,1,1980.00,2023-05-25,2023-06-04,10,Wallet,Delivered,4.1,89
+ORD-10073,CUST-1789,Male,31,West,Ahmedabad,Sports,Team Sports,Team Sports Product 38,1100.00,0,0.00,1100.00,2,2200.00,2023-05-27,2023-06-03,7,UPI,Delivered,4.4,178
+ORD-10074,CUST-1345,Female,40,Central,Raipur,Beauty,Personal Care,Personal Care Product 34,760.00,15,114.00,646.00,2,1292.00,2023-05-29,2023-06-07,9,Cash on Delivery,Delivered,3.8,56
+ORD-10075,CUST-2123,Male,23,North,Delhi,Food,Bakery,Bakery Product 8,280.00,0,0.00,280.00,5,1400.00,2023-05-31,2023-06-05,5,Credit Card,Delivered,4.3,223
+ORD-10076,CUST-1901,Female,55,South,Kochi,Electronics,Headphones,Headphones Product 45,4200.00,20,840.00,3360.00,1,3360.00,2023-06-02,2023-06-09,7,Debit Card,Delivered,4.6,456
+ORD-10077,CUST-1234,Male,36,East,Guwahati,Clothing,Men Wear,Men Wear Product 27,1250.00,10,125.00,1125.00,2,2250.00,2023-06-04,2023-06-11,7,Net Banking,Delivered,4.0,103
+ORD-10078,CUST-2456,Female,28,West,Pune,Toys,Remote Control,Remote Control Product 22,1650.00,0,0.00,1650.00,1,1650.00,2023-06-06,2023-06-13,7,UPI,Delivered,4.5,187
+ORD-10079,CUST-1567,Male,44,South,Hyderabad,Books,Biography,Biography Product 11,480.00,5,24.00,456.00,2,912.00,2023-06-08,2023-06-15,7,Wallet,Delivered,4.2,134
+ORD-10080,CUST-2234,Female,21,North,Amritsar,Home & Kitchen,Bedding,Bedding Product 34,2800.00,25,700.00,2100.00,1,2100.00,2023-06-10,2023-06-21,11,Credit Card,Delivered,4.0,67
+ORD-10081,CUST-1678,Male,39,West,Mumbai,Sports,Water Sports,Water Sports Product 15,1400.00,15,210.00,1190.00,2,2380.00,2023-06-12,2023-06-19,7,Debit Card,Cancelled,,0
+ORD-10082,CUST-2109,Female,32,East,Kolkata,Beauty,Skincare,Skincare Product 29,1100.00,20,220.00,880.00,3,2640.00,2023-06-14,2023-06-22,8,UPI,Delivered,4.8,389
+ORD-10083,CUST-1456,Male,47,Central,Bhopal,Food,Dairy,Dairy Product 8,200.00,0,0.00,200.00,5,1000.00,2023-06-16,2023-06-21,5,Cash on Delivery,Delivered,3.6,145
+ORD-10084,CUST-2287,Female,24,South,Chennai,Toys,Dolls,Dolls Product 36,420.00,10,42.00,378.00,2,756.00,2023-06-18,2023-06-25,7,Net Banking,Delivered,4.1,52
+ORD-10085,CUST-1112,Male,51,North,Delhi,Electronics,Camera,Camera Product 7,28000.00,10,2800.00,25200.00,1,25200.00,2023-06-20,2023-06-29,9,Credit Card,Delivered,4.9,678
+ORD-10086,CUST-2378,Female,27,West,Surat,Clothing,Kids Wear,Kids Wear Product 28,720.00,15,108.00,612.00,3,1836.00,2023-06-22,2023-06-29,7,Debit Card,Delivered,3.7,78
+ORD-10087,CUST-1634,Male,38,East,Bhubaneswar,Books,Fiction,Fiction Product 41,410.00,0,0.00,410.00,2,820.00,2023-06-24,2023-07-01,7,UPI,Delivered,4.3,167
+ORD-10088,CUST-2012,Female,43,South,Bangalore,Home & Kitchen,Furniture,Furniture Product 19,15000.00,20,3000.00,12000.00,1,12000.00,2023-06-26,2023-07-08,12,Wallet,Delivered,4.5,234
+ORD-10089,CUST-1789,Male,30,West,Ahmedabad,Sports,Fitness,Fitness Product 38,820.00,5,41.00,779.00,2,1558.00,2023-06-28,2023-07-05,7,Credit Card,Processing,,0
+ORD-10090,CUST-1345,Female,56,North,Chandigarh,Beauty,Makeup,Makeup Product 19,780.00,20,156.00,624.00,1,624.00,2023-06-30,2023-07-08,8,Cash on Delivery,Delivered,4.0,289
+ORD-10091,CUST-2123,Male,25,East,Kolkata,Food,Snacks,Snacks Product 15,260.00,0,0.00,260.00,4,1040.00,2023-07-02,2023-07-07,5,Debit Card,Delivered,3.9,198
+ORD-10092,CUST-1901,Female,34,Central,Indore,Toys,Board Games,Board Games Product 7,560.00,10,56.00,504.00,2,1008.00,2023-07-04,2023-07-11,7,UPI,Delivered,4.4,87
+ORD-10093,CUST-1234,Male,49,South,Hyderabad,Electronics,Mobile,Mobile Product 28,5200.00,15,780.00,4420.00,1,4420.00,2023-07-06,2023-07-13,7,Net Banking,Delivered,4.7,834
+ORD-10094,CUST-2456,Female,22,West,Mumbai,Clothing,Women Wear,Women Wear Product 44,1450.00,30,435.00,1015.00,2,2030.00,2023-07-08,2023-07-17,9,Credit Card,Delivered,3.5,56
+ORD-10095,CUST-1567,Male,41,North,Jaipur,Books,Non-Fiction,Non-Fiction Product 18,620.00,5,31.00,589.00,1,589.00,2023-07-10,2023-07-17,7,Wallet,Delivered,4.2,123
+ORD-10096,CUST-2234,Female,33,East,Patna,Home & Kitchen,Cookware,Cookware Product 47,2800.00,10,280.00,2520.00,2,5040.00,2023-07-12,2023-07-21,9,Debit Card,Delivered,4.3,98
+ORD-10097,CUST-1678,Male,58,South,Chennai,Sports,Outdoor,Outdoor Product 24,650.00,0,0.00,650.00,3,1950.00,2023-07-14,2023-07-21,7,UPI,Returned,,0
+ORD-10098,CUST-2109,Female,26,West,Pune,Beauty,Haircare,Haircare Product 37,680.00,15,102.00,578.00,2,1156.00,2023-07-16,2023-07-24,8,Cash on Delivery,Delivered,4.6,312
+ORD-10099,CUST-1456,Male,37,Central,Nagpur,Food,Beverages,Beverages Product 26,350.00,0,0.00,350.00,3,1050.00,2023-07-18,2023-07-23,5,Credit Card,Delivered,3.8,189
+ORD-10100,CUST-2287,Female,44,North,Delhi,Toys,Educational,Educational Product 41,480.00,20,96.00,384.00,2,768.00,2023-07-20,2023-07-27,7,Net Banking,Delivered,4.1,65
+ORD-10101,CUST-1112,Male,29,South,Kochi,Electronics,Laptop,Laptop Product 36,55000.00,10,5500.00,49500.00,1,49500.00,2023-07-22,2023-07-30,8,Debit Card,Delivered,4.8,1023
+ORD-10102,CUST-2378,Female,50,East,Guwahati,Clothing,Footwear,Footwear Product 7,1950.00,25,487.50,1462.50,1,1462.50,2023-07-24,2023-08-02,9,UPI,Delivered,3.9,87
+ORD-10103,CUST-1634,Male,23,West,Ahmedabad,Books,Academic,Academic Product 23,750.00,0,0.00,750.00,2,1500.00,2023-07-26,2023-08-02,7,Wallet,Delivered,4.3,145
+ORD-10104,CUST-2012,Female,38,Central,Raipur,Home & Kitchen,Appliances,Appliances Product 37,7800.00,20,1560.00,6240.00,1,6240.00,2023-07-28,2023-08-08,11,Credit Card,Shipped,,0
+ORD-10105,CUST-1789,Male,45,North,Amritsar,Sports,Yoga,Yoga Product 14,1050.00,5,52.50,997.50,2,1995.00,2023-07-30,2023-08-06,7,Debit Card,Delivered,4.5,267
+ORD-10106,CUST-1345,Female,28,South,Bangalore,Beauty,Fragrance,Fragrance Product 29,2500.00,20,500.00,2000.00,1,2000.00,2023-08-01,2023-08-10,9,Cash on Delivery,Delivered,4.7,456
+ORD-10107,CUST-2123,Male,52,East,Kolkata,Food,Organic,Organic Product 43,450.00,0,0.00,450.00,4,1800.00,2023-08-03,2023-08-08,5,UPI,Delivered,4.0,234
+ORD-10108,CUST-1901,Female,31,West,Mumbai,Toys,Action Figures,Action Figures Product 12,780.00,15,117.00,663.00,1,663.00,2023-08-05,2023-08-12,7,Net Banking,Cancelled,,0
+ORD-10109,CUST-1234,Male,42,North,Delhi,Electronics,Headphones,Headphones Product 18,6800.00,25,1700.00,5100.00,1,5100.00,2023-08-07,2023-08-14,7,Credit Card,Delivered,4.9,567
+ORD-10110,CUST-2456,Female,35,Central,Bhopal,Clothing,Men Wear,Men Wear Product 8,1180.00,10,118.00,1062.00,2,2124.00,2023-08-09,2023-08-16,7,Debit Card,Delivered,3.7,92
+ORD-10111,CUST-1567,Male,27,South,Hyderabad,Books,Fiction,Fiction Product 15,360.00,0,0.00,360.00,3,1080.00,2023-08-11,2023-08-18,7,UPI,Delivered,4.2,178
+ORD-10112,CUST-2234,Female,46,East,Bhubaneswar,Home & Kitchen,Decor,Decor Product 6,1950.00,10,195.00,1755.00,2,3510.00,2023-08-13,2023-08-22,9,Wallet,Delivered,4.4,123
+ORD-10113,CUST-1678,Male,33,West,Pune,Sports,Team Sports,Team Sports Product 12,980.00,0,0.00,980.00,2,1960.00,2023-08-15,2023-08-22,7,Cash on Delivery,Delivered,4.1,189
+ORD-10114,CUST-2109,Female,55,North,Jaipur,Beauty,Skincare,Skincare Product 16,1350.00,20,270.00,1080.00,3,3240.00,2023-08-17,2023-08-26,9,Credit Card,Delivered,4.6,345
+ORD-10115,CUST-1456,Male,24,South,Chennai,Food,Snacks,Snacks Product 36,245.00,0,0.00,245.00,5,1225.00,2023-08-19,2023-08-24,5,Debit Card,Delivered,3.5,167
+ORD-10116,CUST-2287,Female,39,East,Patna,Toys,Remote Control,Remote Control Product 38,1780.00,15,267.00,1513.00,1,1513.00,2023-08-21,2023-08-29,8,UPI,Delivered,4.3,78
+ORD-10117,CUST-1112,Male,47,West,Surat,Electronics,Tablet,Tablet Product 7,28500.00,10,2850.00,25650.00,1,25650.00,2023-08-23,2023-08-31,8,Net Banking,Delivered,4.8,712
+ORD-10118,CUST-2378,Female,30,Central,Indore,Books,Non-Fiction,Non-Fiction Product 44,650.00,5,32.50,617.50,2,1235.00,2023-08-25,2023-09-01,7,Wallet,Delivered,4.0,134
+ORD-10119,CUST-1634,Male,41,North,Delhi,Clothing,Women Wear,Women Wear Product 22,1600.00,20,320.00,1280.00,1,1280.00,2023-08-27,2023-09-04,8,Credit Card,Delivered,3.8,67
+ORD-10120,CUST-2012,Female,22,South,Bangalore,Home & Kitchen,Bedding,Bedding Product 19,3100.00,25,775.00,2325.00,2,4650.00,2023-08-29,2023-09-09,11,Debit Card,Delivered,4.5,189
+ORD-10121,CUST-1789,Male,36,East,Kolkata,Sports,Fitness,Fitness Product 11,760.00,10,76.00,684.00,3,2052.00,2023-08-31,2023-09-07,7,UPI,Cancelled,,0
+ORD-10122,CUST-1345,Female,52,West,Mumbai,Beauty,Makeup,Makeup Product 33,850.00,15,127.50,722.50,2,1445.00,2023-09-02,2023-09-11,9,Cash on Delivery,Delivered,4.2,267
+ORD-10123,CUST-2123,Male,28,North,Chandigarh,Food,Dairy,Dairy Product 22,220.00,0,0.00,220.00,4,880.00,2023-09-04,2023-09-09,5,Net Banking,Delivered,3.9,198
+ORD-10124,CUST-1901,Female,43,Central,Nagpur,Toys,Dolls,Dolls Product 24,350.00,10,35.00,315.00,3,945.00,2023-09-06,2023-09-13,7,Credit Card,Delivered,4.3,56
+ORD-10125,CUST-1234,Male,31,South,Kochi,Electronics,Mobile,Mobile Product 43,6800.00,20,1360.00,5440.00,1,5440.00,2023-09-08,2023-09-15,7,Debit Card,Delivered,4.7,945
+ORD-10126,CUST-2456,Female,48,East,Guwahati,Clothing,Accessories,Accessories Product 6,580.00,0,0.00,580.00,2,1160.00,2023-09-10,2023-09-17,7,UPI,Delivered,4.0,89
+ORD-10127,CUST-1567,Male,25,West,Ahmedabad,Books,Comics,Comics Product 42,320.00,0,0.00,320.00,4,1280.00,2023-09-12,2023-09-19,7,Wallet,Delivered,4.4,212
+ORD-10128,CUST-2234,Female,37,North,Delhi,Home & Kitchen,Cookware,Cookware Product 13,2600.00,15,390.00,2210.00,1,2210.00,2023-09-14,2023-09-23,9,Credit Card,Delivered,4.1,98
+ORD-10129,CUST-1678,Male,54,South,Hyderabad,Sports,Water Sports,Water Sports Product 29,1600.00,10,160.00,1440.00,2,2880.00,2023-09-16,2023-09-23,7,Cash on Delivery,Returned,,0
+ORD-10130,CUST-2109,Female,29,East,Kolkata,Beauty,Haircare,Haircare Product 8,590.00,20,118.00,472.00,3,1416.00,2023-09-18,2023-09-27,9,Debit Card,Delivered,4.6,378
+ORD-10131,CUST-1456,Male,40,West,Pune,Food,Bakery,Bakery Product 47,290.00,0,0.00,290.00,5,1450.00,2023-09-20,2023-09-25,5,UPI,Delivered,3.7,145
+ORD-10132,CUST-2287,Female,23,Central,Bhopal,Toys,Board Games,Board Games Product 15,590.00,10,59.00,531.00,2,1062.00,2023-09-22,2023-09-29,7,Net Banking,Delivered,4.2,76
+ORD-10133,CUST-1112,Male,45,North,Amritsar,Electronics,Camera,Camera Product 33,24000.00,15,3600.00,20400.00,1,20400.00,2023-09-24,2023-10-03,9,Credit Card,Delivered,4.9,634
+ORD-10134,CUST-2378,Female,32,South,Chennai,Clothing,Kids Wear,Kids Wear Product 14,680.00,20,136.00,544.00,3,1632.00,2023-09-26,2023-10-03,7,Debit Card,Delivered,3.6,54
+ORD-10135,CUST-1634,Male,57,East,Bhubaneswar,Books,Biography,Biography Product 38,520.00,5,26.00,494.00,2,988.00,2023-09-28,2023-10-05,7,UPI,Delivered,4.3,167
+ORD-10136,CUST-2012,Female,26,West,Mumbai,Home & Kitchen,Furniture,Furniture Product 42,18000.00,20,3600.00,14400.00,1,14400.00,2023-09-30,2023-10-12,12,Wallet,Delivered,4.5,289
+ORD-10137,CUST-1789,Male,42,North,Delhi,Sports,Outdoor,Outdoor Product 7,720.00,0,0.00,720.00,2,1440.00,2023-10-02,2023-10-09,7,Cash on Delivery,Shipped,,0
+ORD-10138,CUST-1345,Female,35,Central,Indore,Beauty,Personal Care,Personal Care Product 26,820.00,15,123.00,697.00,2,1394.00,2023-10-04,2023-10-13,9,Credit Card,Delivered,4.0,234
+ORD-10139,CUST-2123,Male,19,South,Bangalore,Food,Beverages,Beverages Product 12,380.00,0,0.00,380.00,4,1520.00,2023-10-06,2023-10-11,5,Debit Card,Delivered,3.8,189
+ORD-10140,CUST-1901,Female,48,East,Patna,Toys,Action Figures,Action Figures Product 29,890.00,20,178.00,712.00,1,712.00,2023-10-08,2023-10-15,7,UPI,Delivered,4.4,92
+ORD-10141,CUST-1234,Male,33,West,Surat,Electronics,Headphones,Headphones Product 7,7500.00,25,1875.00,5625.00,1,5625.00,2023-10-10,2023-10-17,7,Net Banking,Delivered,4.8,678
+ORD-10142,CUST-2456,Female,41,North,Jaipur,Clothing,Men Wear,Men Wear Product 33,1320.00,10,132.00,1188.00,2,2376.00,2023-10-12,2023-10-19,7,Wallet,Delivered,3.9,123
+ORD-10143,CUST-1567,Male,28,South,Hyderabad,Books,Fiction,Fiction Product 29,380.00,0,0.00,380.00,3,1140.00,2023-10-14,2023-10-21,7,Credit Card,Delivered,4.2,189
+ORD-10144,CUST-2234,Female,55,East,Kolkata,Home & Kitchen,Appliances,Appliances Product 21,9200.00,15,1380.00,7820.00,1,7820.00,2023-10-16,2023-10-27,11,Debit Card,Delivered,4.6,345
+ORD-10145,CUST-1678,Male,24,West,Pune,Sports,Yoga,Yoga Product 38,1100.00,5,55.00,1045.00,2,2090.00,2023-10-18,2023-10-25,7,UPI,Cancelled,,0
+ORD-10146,CUST-2109,Female,39,Central,Nagpur,Beauty,Skincare,Skincare Product 3,1450.00,20,290.00,1160.00,3,3480.00,2023-10-20,2023-10-29,9,Cash on Delivery,Delivered,4.7,412
+ORD-10147,CUST-1456,Male,46,North,Delhi,Food,Organic,Organic Product 16,490.00,0,0.00,490.00,4,1960.00,2023-10-22,2023-10-27,5,Net Banking,Delivered,3.9,167
+ORD-10148,CUST-2287,Female,31,South,Kochi,Toys,Educational,Educational Product 26,440.00,10,44.00,396.00,2,792.00,2023-10-24,2023-10-31,7,Credit Card,Delivered,4.1,78
+ORD-10149,CUST-1112,Male,52,East,Guwahati,Electronics,Laptop,Laptop Product 29,68000.00,10,6800.00,61200.00,1,61200.00,2023-10-26,2023-11-03,8,Debit Card,Delivered,4.9,1156
+ORD-10150,CUST-2378,Female,27,West,Ahmedabad,Clothing,Women Wear,Women Wear Product 8,1250.00,25,312.50,937.50,2,1875.00,2023-10-28,2023-11-06,9,UPI,Delivered,3.7,67
